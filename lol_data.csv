@@ -1,0 +1,11 @@
+Handle,Title,Description,Product Type,Vendor,Tags,Price,Image URL,Collection
+tshirt-red,Cotton T-Shirt,A comfortable red cotton t-shirt,Apparel,Fashion Co.,clothing,30,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500,Apparel
+tshirt-blue,Blue T-Shirt,A cool blue cotton t-shirt,Apparel,Fashion Co.,clothing,32,https://images.unsplash.com/photo-1520975695725-c1c5f8f6a6a7?w=500,Apparel
+tshirt-green,Green T-Shirt,A stylish green t-shirt,Apparel,Fashion Co.,clothing,35,https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500,Apparel
+hoodie-black,Black Hoodie,A warm black hoodie,Apparel,Fashion Co.,clothing,50,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500,Apparel
+hoodie-gray,Gray Hoodie,A cozy gray hoodie,Apparel,Fashion Co.,clothing,48,https://images.unsplash.com/photo-1520975695725-c1c5f8f6a6a7?w=500,Apparel
+ceramic-mug-red,Red Mug,A vibrant red ceramic mug,Homeware,Home Goods,kitchen,20,https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500,Kitchen
+ceramic-mug-blue,Blue Mug,A bright blue ceramic mug,Homeware,Home Goods,kitchen,22,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500,Kitchen
+ceramic-mug-green,Green Mug,A beautiful green ceramic mug,Homeware,Home Goods,kitchen,25,https://images.unsplash.com/photo-1520975695725-c1c5f8f6a6a7?w=500,Kitchen
+notebook,Spiral Notebook,A handy spiral notebook,Stationery,Office Co.,office,10,https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500,Stationery
+pen,Blue Pen,A smooth writing blue pen,Stationery,Office Co.,office,5,https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500,Stationery
